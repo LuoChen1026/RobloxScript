@@ -328,7 +328,7 @@ Section:Button({
             })
         end
     end
-    
+})
     Section:Button({
     Title = "试炼-Ixa",
     Description = "星火汉化",
@@ -387,7 +387,7 @@ Section:Button({
             })
         end
     end
-    
+})
     Section:Button({
     Title = "我们的处决-大肉帮",
     Description = "大肉帮制作",
