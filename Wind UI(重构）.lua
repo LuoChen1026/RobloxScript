@@ -3149,7 +3149,7 @@ PaddingBottom=UDim.new(0,16),
 
 
 
-local az=ae("Exit","log-out",function()
+local az=ae("退出","log-out",function()
 al:Close()()
 end,"Tertiary",ax.Frame)
 
@@ -3161,7 +3161,7 @@ az.AnchorPoint=Vector2.new(0,1)
 end
 
 if ag.KeySystem.URL then
-ae("Get key","key",function()
+ae("获取卡密","key",function()
 setclipboard(ag.KeySystem.URL)
 end,"Secondary",ax.Frame)
 end
@@ -3351,8 +3351,8 @@ end)
 ab.AddSignal(v.MouseButton1Click,function()
 r.Copy()
 ag.WindUI:Notify{
-Title="Key System",
-Content="Key link copied to clipboard.",
+Title="卡密系统",
+Content="卡密获取链接已复制到剪辑板.",
 Image="key",
 }
 end)
@@ -3390,7 +3390,7 @@ task.wait(0.4)
 ai(true)
 end
 
-local aA=ae("确认","arrow-right",function()
+local aA=ae("验证","arrow-right",function()
 local aA=tostring(an or"empty")local aB=
 ag.Folder or ag.Title
 
@@ -3408,7 +3408,7 @@ end
 else
 ag.WindUI:Notify{
 Title="卡密系统. 错误",
-Content="Invalid key.",
+Content="卡密无效.",
 Icon="triangle-alert",
 }
 end
@@ -3440,7 +3440,7 @@ if b then
 handleSuccess(aA)
 else
 ag.WindUI:Notify{
-Title="Key System. Error",
+Title="卡密系统. 错误",
 Content=d,
 Icon="triangle-alert",
 }
