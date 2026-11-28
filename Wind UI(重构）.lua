@@ -2383,39 +2383,39 @@ return aa end function a.j()
 local aa={}
 
 function aa.New(ab,ac,ad)
-JunkieProtected.API_KEY=ac
+JunkieProtected.API_KEY=ab
 JunkieProtected.PROVIDER=ad
 JunkieProtected.SERVICE_ID=ab
 
 local function ValidateKey(ae)
 if not ae or ae==""then
-print"No key provided!"
+print"没有卡密被提供!"
 
-return false,"No key provided. Please get a key."
+return false,"没有卡密被提供. 请获取一个卡密."
 end
 
 local af=JunkieProtected.IsKeylessMode()
 if af and af.keyless_mode then
-print"Keyless mode enabled. Starting script..."
-return true,"Keyless mode enabled. Starting script..."
+print"无卡密模式已开启. 正在启动脚本..."
+return true,"无卡密模式已开启. 正在启动脚本..."
 end
 
 local ag=JunkieProtected.ValidateKey{Key=ae}
 if ag=="valid"then
-print"Key is valid! Starting script..."
+print"卡密有效! 正在启动脚本..."
 load()
 if _G.JD_IsPremium then
-print"Premium user detected!"
+print"检测到高级版用户!"
 else
-print"Standard user"
+print"免费版用户"
 end
 
-return true,"Key is valid!"
+return true,"卡密有效!"
 else
 local ah=JunkieProtected.GetKeyLink()
-print"Invalid key!"
+print"卡密无效!"
 
-return false,"Invalid key. Get one from:"..ah
+return false,"卡密无效. 获取卡密:"..ah
 end
 end
 
@@ -3390,7 +3390,7 @@ task.wait(0.4)
 ai(true)
 end
 
-local aA=ae("Submit","arrow-right",function()
+local aA=ae("确认","arrow-right",function()
 local aA=tostring(an or"empty")local aB=
 ag.Folder or ag.Title
 
@@ -3407,7 +3407,7 @@ ai(true)
 end
 else
 ag.WindUI:Notify{
-Title="Key System. Error",
+Title="卡密系统. 错误",
 Content="Invalid key.",
 Icon="triangle-alert",
 }
