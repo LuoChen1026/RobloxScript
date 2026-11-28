@@ -266,18 +266,18 @@ local Section = Tab:Section({
 })
 
 Section:Button({
-    Title = "LC-XH",
-    Description = "星火制作",
-    Tooltip = "二改NEX",
+    Title = "LC-NEX",
+    Description = "NEX制作",
+    Tooltip = "NEX",
     Disabled = false,
     Callback = function()
         local ok, err = pcall(function()
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/LuoChen1026/RobloxScript/main/LC-XH.lua"))()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/LuoChen1026/RobloxScript/main/LC-NEX.lua"))()
         end)
         if ok then
             WindUI:Notify({
                 Title = "脚本执行成功！",
-                Content = "LC‑XH脚本已经成功执行！",
+                Content = "LC‑NEX脚本已经成功执行！",
                 Duration = 3,
                 Icon = "check-circle",
             })
@@ -298,7 +298,7 @@ local Tab = Window:Tab({
 })
 
 local Section = Tab:Section({
-    Title = "试炼",
+    Title = "试炼Examination",
     Icon = "brain",
     Opened = false,
 })
@@ -328,27 +328,79 @@ Section:Button({
             })
         end
     end
+    
+    Section:Button({
+    Title = "试炼-Ixa",
+    Description = "星火汉化",
+    Tooltip = "汉化老外的",
+    Disabled = false,
+    Callback = function()
+        local ok, err = pcall(function()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/LuoChen1026/RobloxScript/main/%E8%AF%95%E7%82%BC-Ixa.lua"))()
+        end)
+        if ok then
+            WindUI:Notify({
+                Title = "脚本执行成功！",
+                Content = "试炼‑Ixa脚本已经成功执行！",
+                Duration = 3,
+                Icon = "check-circle",
+            })
+        else
+            WindUI:Notify({
+                Title = "脚本执行失败",
+                Content = tostring(err),
+                Duration = 4,
+                Icon = "x-circle"
+            })
+        end
+    end
 })
 
 local Section = Tab:Section({
-    Title = "我们的处决",
+    Title = "我们的处决OE",
     Icon = "gem",
     Opened = false,
 })
 
 Section:Button({
-    Title = "我们的处决-XH",
-    Description = "星火制作",
-    Tooltip = "二改Zero",
+    Title = "我们的处决-Zero",
+    Description = "Zero制作",
+    Tooltip = "Zero",
     Disabled = false,
     Callback = function()
         local ok, err = pcall(function()
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/LuoChen1026/RobloxScript/main/OE-XH.lua"))()
+            loadstring(game:HttpGet("https://scriptblox.com/raw/Our-Execution-OE-137018"))()
         end)
         if ok then
             WindUI:Notify({
                 Title = "脚本执行成功！",
-                Content = "OE-XH脚本已经成功执行！",
+                Content = "OE-Zero脚本已经成功执行！",
+                Duration = 3,
+                Icon = "check-circle",
+            })
+        else
+            WindUI:Notify({
+                Title = "脚本执行失败",
+                Content = tostring(err),
+                Duration = 4,
+                Icon = "x-circle"
+            })
+        end
+    end
+    
+    Section:Button({
+    Title = "我们的处决-大肉帮",
+    Description = "大肉帮制作",
+    Tooltip = "大肉帮",
+    Disabled = false,
+    Callback = function()
+        local ok, err = pcall(function()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/LuoChen1026/RobloxScript/main/%E6%88%91%E4%BB%AC%E7%9A%84%E5%A4%84%E5%86%B3-%E5%A4%A7%E8%82%89%E5%B8%AE.lua"))()
+        end)
+        if ok then
+            WindUI:Notify({
+                Title = "脚本执行成功！",
+                Content = "OE-大肉帮脚本已经成功执行！",
                 Duration = 3,
                 Icon = "check-circle",
             })
